@@ -1,6 +1,6 @@
 # Capsum — Frontend
 
-A demo UI for [Capsum](https://github.com/sameerahmd/capsum-fe.git),
+A demo UI for [Capsum](https://github.com/sameerahmd/capsum-be.git),
 an AI video captioning agent. Paste or upload a `tasks.json`-shaped payload,
 send it to the backend API, and see the generated captions — in all four
 styles — rendered back as caption cues.
@@ -9,7 +9,7 @@ styles — rendered back as caption cues.
 > backend's Docker image, run as a batch job. This app just makes the
 > pipeline demonstrable in a browser.
 
-**Backend repo:** https://github.com/sameerahmd/capsum-fe.git
+**Backend repo:** https://github.com/sameerahmd/capsum-be.git
 — set that up first, since this app needs it running to do anything.
 
 ---
@@ -17,13 +17,13 @@ styles — rendered back as caption cues.
 ## Requirements
 
 - Node.js 18+
-- The [backend](https://github.com/<your-username>/video-captioning-agent)
+- The [backend](https://github.com/sameerahmd/capsum-fe.git
   running locally or deployed somewhere reachable
 
 ## 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/video-captioning-agent-fe.git
+git clone https://github.com/sameerahmd/capsum-fe.git
 cd video-captioning-agent-fe
 ```
 
